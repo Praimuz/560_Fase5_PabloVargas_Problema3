@@ -6,7 +6,7 @@ Fase 5 - Evaluación Final POA
 Problema 3: Reabastecimiento de inventario
 
 Autor: Pablo Andres Vargas Velez
-CC 1143977863
+Grupo: 213022_560
 
 Descripción:
     Programa que recibe una matriz de inventario con el formato
